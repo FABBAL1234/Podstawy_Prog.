@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/CLIONN/C+++/zadanie2 wyk9/cmake-build-debug",
+  "command": "D:\\CLION\\bin\\mingw\\bin\\gcc.exe -g -std=gnu2x -fdiagnostics-color=always -o CMakeFiles\\zadanie2_wyk9.dir\\main.c.obj -c \"D:\\CLIONN\\C+++\\zadanie2 wyk9\\main.c\"",
+  "file": "D:/CLIONN/C+++/zadanie2 wyk9/main.c",
+  "output": "D:/CLIONN/C+++/zadanie2 wyk9/cmake-build-debug/CMakeFiles/zadanie2_wyk9.dir/main.c.obj"
+},
+{
+  "directory": "D:/CLIONN/C+++/zadanie2 wyk9/cmake-build-debug",
+  "command": "D:\\CLION\\bin\\mingw\\bin\\gcc.exe -g -std=gnu2x -fdiagnostics-color=always -o CMakeFiles\\zadanie2_wyk9.dir\\functions.c.obj -c \"D:\\CLIONN\\C+++\\zadanie2 wyk9\\functions.c\"",
+  "file": "D:/CLIONN/C+++/zadanie2 wyk9/functions.c",
+  "output": "D:/CLIONN/C+++/zadanie2 wyk9/cmake-build-debug/CMakeFiles/zadanie2_wyk9.dir/functions.c.obj"
+}
+]
