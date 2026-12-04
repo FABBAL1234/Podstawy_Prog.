@@ -1,0 +1,3 @@
+D:/CLIONN/C+++/zad2_wyk6/cmake-build-debug/CMakeFiles/zad2_wyk6.dir
+D:/CLIONN/C+++/zad2_wyk6/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/CLIONN/C+++/zad2_wyk6/cmake-build-debug/CMakeFiles/rebuild_cache.dir
