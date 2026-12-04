@@ -1,0 +1,10 @@
+D:\CLION\bin\cmake\win\x64\bin\cmake.exe -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=D:/CLION/bin/ninja/win/x64/ninja.exe -G Ninja -S D:\CLIONN\C+++\zadanie3_wyk6 -B D:\CLIONN\C+++\zadanie3_wyk6\cmake-build-debug
+-- The C compiler identification is GNU 15.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: D:/CLION/bin/mingw/bin/gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: D:/CLIONN/C+++/zadanie3_wyk6/cmake-build-debug
